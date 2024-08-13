@@ -1,7 +1,6 @@
-# AI-Powered Heart Disease Risk Assessment App [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_red.svg)](https://ai-powered-heart-disease-assessment.streamlit.app/)
+# AI-Powered Heart Disease Risk Assessment App 
 This project is a part of the Probability and Statistics for Artificial Intelligence (AAI-500) course in [the Applied Artificial Intelligence Master Program](https://onlinedegrees.sandiego.edu/masters-applied-artificial-intelligence/) at [the University of San Diego (USD)](https://www.sandiego.edu/). 
 
-[streamlit app](https://ai-powered-heart-disease-assessment.streamlit.app/)
 -- **Project Status: Completed**
 
 ## **Introduction**:
@@ -44,10 +43,10 @@ The AI-Powered Heart Disease Risk Assessment App aims to provide users with tail
 * **SHAP**: Features Importance.
 
 ## **Repository Contents**: 
-* [Data Wrangling and Pre-Processing Code](https://github.com/akthammomani/AI_powered_heart_disease_risk_assessment_app/tree/main/Notebooks/Data_wrangling_pre_processing)
-* [Exploratory Data Analysis (EDA) Code](https://github.com/akthammomani/AI_powered_heart_disease_risk_assessment_app/tree/main/Notebooks/Exploratory_Data_Analysis)
-* [Modeling Code](https://github.com/akthammomani/AI_powered_heart_disease_risk_assessment_app/tree/main/Notebooks/Modeling)
-* [App Development](https://github.com/akthammomani/AI_powered_heart_disease_risk_assessment_app/tree/main/App)
+* [Data Wrangling and Pre-Processing Code](https://github.com/lionajuanabel/AIHeartDisease-Assessment/tree/main/Notebooks/Data_wrangling_pre_processing)
+* [Exploratory Data Analysis (EDA) Code](https://github.com/lionajuanabel/AIHeartDisease-Assessment/tree/main/Notebooks/Exploratory_Data_Analysis)
+* [Modeling Code](https://github.com/lionajuanabel/AIHeartDisease-Assessment/tree/main/Notebooks/Modeling)
+* [App Development](https://github.com/lionajuanabel/AIHeartDisease-Assessment/tree/main/App)
 
 ## **Features:**
 
@@ -83,7 +82,7 @@ To set up and run the AI-powered heart disease risk assessment app, follow these
 
 ### Step 1: Clone the Repository:
 ```sh
-git clone https://github.com/akthammomani/AI_powered_heart_disease_risk_assessment_app.git
+git clone https://github.com/lionajuanabel/AIHeartDisease-Assessment.git
 cd AI_powered_heart_disease_risk_assessment_app
 ```
 ### Step 2: Set Up a Virtual Environment
